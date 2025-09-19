@@ -1,0 +1,19 @@
+.nav-navbar {
+    background-color: #2d5413;
+    padding: 2rem;
+    margin: -1rem;
+    width: 100%; /* Make the navbar take full width */
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space out the content */
+    align-items: center; /* Align items vertically */
+    font-size: larger !important;
+    color: #fffff4;
+}
+
+
+.nav-navbar-text {
+    font-size: large;
+    color: #fffff4;
+    text-decoration: none;
+    padding: 1rem;
+}

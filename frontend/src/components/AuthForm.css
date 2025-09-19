@@ -1,0 +1,50 @@
+.login-error-model {
+    color: #fffff4;
+    align-content: last baseline;
+    text-align: center;
+    font-size: larger;
+    background-color: #940000;
+    padding: 1rem;
+    margin: -1rem 30%;
+    border-radius: 5px;
+    margin-top: 3rem;
+}
+
+
+.login-auth-form {
+    text-align: center;
+    font-size: larger;
+    margin: 2rem;
+}
+
+
+.login-input-element {
+    border-radius: 5px;
+    padding: 1.2rem;
+    margin: 0.5rem 0rem;
+    width: 25rem;
+    border: 1px solid #2d5413;
+    margin: 1rem 0rem;
+    background-color: #fffff4;
+}
+
+
+.login-submit-button {
+    background-color: #fffff4;
+    border: 0px;
+    font-size: larger;
+    border-radius: 5px;
+    margin: 2rem 2rem 1rem 2rem;
+    padding: 0.8rem 2rem;
+    color: #2d5413;
+}
+
+
+.login-form-model {
+    background-color: #2d5413;
+    margin: 3% 30%;
+    color: #fffff4;
+    padding: 3rem;
+    border-radius: 10px;
+
+}
